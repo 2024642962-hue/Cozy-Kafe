@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cozy Cafe | Secawan Kopi, Sejambak Bahagia</title>
+
+  <!-- BAHAGIAN CSS (GAYA & WARNA) DIGABUNG TERUS DI SINI -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #FAF7F2; /* Warna krim lembut */
+      color: #3B281E;            /* Warna tulisan coklat gelap */
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    /* Navigasi Atas */
+    .navbar {
+      background-color: #FFFFFF;
+      border-bottom: 1px solid #E2D3C1;
+      padding: 15px 0;
+    }
+
+    .nav-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo-box {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: Georgia, serif;
+      font-size: 22px;
+      font-weight: bold;
+      color: #5C3D2E;
+    }
+
+    .logo-img {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .nav-menu a:hover,
+    .nav-menu a.active {
+      color: #A06A42;
+      font-weight: bold;
+    }
+
+    .btn-book {
+      background-color: #A06A42; /* Warna karamel */
+      color: #FFFFFF !important;
+      padding: 8px 18px;
+      border-radius: 25px;
+    }
+
+    /* Butang Umum */
+    .btn-primary {
+      display: inline-block;
+      background-color: #A06A42;
+      color: #FFFFFF;
+      padding: 12px 24px;
+      border-radius: 25px;
+      font-weight: bold;
+      margin-right: 10px;
+    }
+
+    .btn-outline {
+      display: inline-block;
+      border: 2px solid #5C3D2E;
+      color: #5C3D2E;
+      padding: 10px 22px;
+      border-radius: 25px;
+      font-weight: bold;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 60px 0;
+    }
+
+    .hero-flex {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .hero-text {
+      flex: 1;
+    }
+
+    .tag {
+      color: #C87D87; /* Dusty rose */
+      font-weight: bold;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .hero-text h1 {
+      font-family: Georgia, serif;
+      font-size: 44px;
+      color: #5C3D2E;
+      line-height: 1.2;
+      margin-bottom: 15px;
+    }
+
+    .desc {
+      margin-bottom: 25px;
+      color: #6E584B;
+    }
+
+    .hero-image {
+      flex: 1;
+    }
+
+    .hero-image img {
+      border-radius: 15px;
+      border: 5px solid #FFFFFF;
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+    }
+
+    /* Menu Pilihan Ramai */
+    .menu-section {
+      padding: 50px 0;
+    }
+
+    .section-title {
+      font-family: Georgia, serif;
+      font-size: 32px;
+      color: #5C3D2E;
+      text-align: center;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: #6E584B;
+      margin-bottom: 35px;
+    }
+
+    .card-grid {
+      display: flex;
+      gap: 25px;
+    }
+
+    .card {
+      flex: 1;
+      background-color: #FFFFFF;
+      border: 1px solid #E2D3C1;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      font-family: Georgia, serif;
+      color: #5C3D2E;
+      margin-bottom: 8px;
+    }
+
+    .card-content p {
+      font-size: 14px;
+      color: #6E584B;
+      margin-bottom: 12px;
+    }
+
+    .price {
+      font-weight: bold;
+      color: #A06A42;
+    }
+
+    /* Banner Sambutan */
+    .banner-section {
+      padding: 30px 0 60px;
+    }
+
+    .banner-box {
+      background-color: #EADCC9;
+      padding: 40px 20px;
+      border-radius: 15px;
+      text-align: center;
+    }
+
+    .banner-box h2 {
+      font-family: Georgia, serif;
+      color: #5C3D2E;
+      margin-bottom: 10px;
+    }
+
+    .banner-box p {
+      margin-bottom: 20px;
+    }
+
+    /* Info Ringkas */
+    .info-section {
+      background-color: #FFFFFF;
+      border-top: 1px solid #E2D3C1;
+      padding: 35px 0;
+    }
+
+    .info-grid {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .info-grid h4 {
+      font-family: Georgia, serif;
+      color: #5C3D2E;
+      margin-bottom: 5px;
+    }
+
+    /* Footer */
+    .footer {
+      background-color: #25160E; /* Espresso gelap */
+      color: #EADCC9;
+      text-align: center;
+      padding: 25px 0;
+      font-size: 14px;
+    }
+
+    /* Supaya kemas di skrin telefon */
+    @media (max-width: 768px) {
+      .nav-flex, .hero-flex, .card-grid, .info-grid {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. MENU NAVIGASI ATAS -->
+  <header class="navbar">
+    <div class="container nav-flex">
+      <a href="index.html" class="logo-box">
+        <img src="logo.png" alt="Logo Cozy Cafe" class="logo-img" onerror="this.style.display='none'">
+        <span>Cozy Cafe</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="promotions.html">Promotions</a>
+        <a href="booking.html" class="btn-book">Book Celebration</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 2. HERO (PAPARAN UTAMA) -->
+  <section class="hero">
+    <div class="container hero-flex">
+      <div class="hero-text">
+        <p class="tag">Tema Autumn &bull; Sungai Petani</p>
+        <h1>Secawan Kopi,<br>Sejambak Bahagia.</h1>
+        <p class="desc">
+          Nikmati aroma kopi segar bersama dekorasi bunga kering musim luruh. 
+          Tempat paling selesa untuk sambutan hari jadi dan ulang tahun anda.
+        </p>
+        <a href="booking.html" class="btn-primary">Tempah Sekarang</a>
+        <a href="menu.html" class="btn-outline">Lihat Menu</a>
+      </div>
+
+      <div class="hero-image">
+        <!-- Guna gambar suasana kafe dari internet supaya terus keluar walaupun belum muat naik gambar -->
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80" alt="Suasana Cozy Cafe">
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. MENU PILIHAN RAMAI -->
+  <section class="menu-section">
+    <div class="container">
+      <h2 class="section-title">Menu Pilihan Ramai</h2>
+      <p class="section-subtitle">Minuman dan pencuci mulut kegemaran pelanggan kami</p>
+
+      <div class="card-grid">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=600&q=80" alt="Rose Latte">
+          <div class="card-content">
+            <h3>Rose &amp; Vanilla Latte</h3>
+            <p>Kopi espresso berkrim dengan aroma vanila dan kelopak mawar.</p>
+            <span class="price">RM 14.90</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=600&q=80" alt="Strawberry Matcha">
+          <div class="card-content">
+            <h3>Strawberry Matcha</h3>
+            <p>Gabungan puri strawberi segar, susu penuh krim dan teh hijau matcha.</p>
+            <span class="price">RM 15.90</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=600&q=80" alt="Floral Tiramisu">
+          <div class="card-content">
+            <h3>Classic Floral Tiramisu</h3>
+            <p>Kek tiramisu lembut berperisa kopi dengan hiasan bunga kering.</p>
+            <span class="price">RM 16.50</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. BANNER TEMPAHAN HARI JADI -->
+  <section class="banner-section">
+    <div class="container banner-box">
+      <h2>Rancang Sambutan Hari Jadi Anda?</h2>
+      <p>Kami sediakan pakej dekorasi meja bunga musim luruh, jambangan bunga mini, dan kek khas.</p>
+      <a href="booking.html" class="btn-primary">Semak Pakej &amp; Tempah</a>
+    </div>
+  </section>
+
+  <!-- 5. MAKLUMAT RINGKAS KAFE -->
+  <section class="info-section">
+    <div class="container info-grid">
+      <div>
+        <h4>Waktu Operasi</h4>
+        <p>Selasa – Ahad: 10.00 PG – 10.00 MLM<br>(Tutup setiap Isnin)</p>
+      </div>
+      <div>
+        <h4>Lokasi Kafe</h4>
+        <p>No. 28, Jalan Lagenda Heights,<br>08000 Sungai Petani, Kedah</p>
+      </div>
+      <div>
+        <h4>Hubungi Kami</h4>
+        <p>Tel: 04-421 8890<br>Emel: hello@cozycafe.my</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. FOOTER BAWAH -->
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Penafian Akademik:</strong> Laman web ini dibina untuk tugasan kursus IMD318 sahaja.</p>
+      <p>&copy; <span id="tahun"></span> Cozy Cafe Sungai Petani. Hak Cipta Terpelihara.</p>
+    </div>
+  </footer>
+
+  <!-- BAHAGIAN JAVASCRIPT DIGABUNG TERUS DI SINI -->
+  <script>
+    document.getElementById("tahun").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
