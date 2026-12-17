@@ -1,0 +1,984 @@
+
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cozy Cafe | About Us</title>
+
+<style>
+
+/* BASIC SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FAF7F2;
+    color: #3B281E;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* NAVIGATION BAR - SAME AS HOMEPAGE */
+.navbar {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E2D3C1;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: bold;
+    color: #5C3D2E;
+}
+
+.logo-img {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: #A06A42;
+    font-weight: bold;
+}
+
+.btn-book {
+    background-color: #A06A42;
+    color: #FFFFFF !important;
+    padding: 8px 18px;
+    border-radius: 25px;
+}
+
+/* GENERAL BUTTON */
+.btn-primary {
+    display: inline-block;
+    background-color: #A06A42;
+    color: #FFFFFF;
+    padding: 12px 24px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* ABOUT HERO */
+.about-hero {
+    padding: 65px 0;
+}
+
+.hero-flex {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.tag {
+    color: #C87D87;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 {
+    font-family: Georgia, serif;
+    font-size: 44px;
+    color: #5C3D2E;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.hero-text p {
+    color: #6E584B;
+    margin-bottom: 20px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 5px solid #FFFFFF;
+}
+
+/* SECTION TITLE */
+.section-title {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    color: #5C3D2E;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #6E584B;
+    margin-bottom: 35px;
+}
+
+/* INTRODUCTION */
+.intro-section {
+    background-color: #EADCC9;
+    padding: 60px 0;
+}
+
+.intro-content {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+    color: #6E584B;
+    line-height: 1.9;
+}
+
+/* OUR OFFERINGS */
+.offer-section {
+    padding: 65px 0;
+}
+
+.offer-flex {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.offer-image {
+    flex: 1;
+}
+
+.offer-image img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 5px solid white;
+}
+
+.offer-text {
+    flex: 1;
+}
+
+.offer-text h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    color: #5C3D2E;
+    margin-bottom: 15px;
+}
+
+.offer-text p {
+    color: #6E584B;
+    line-height: 1.9;
+}
+
+/* VISION AND MISSION */
+.vm-section {
+    background-color: #FFFFFF;
+    padding: 60px 0;
+    border-top: 1px solid #E2D3C1;
+    border-bottom: 1px solid #E2D3C1;
+}
+
+.vm-grid {
+    display: flex;
+    gap: 25px;
+}
+
+.vm-card {
+    flex: 1;
+    background-color: #FAF7F2;
+    border: 1px solid #E2D3C1;
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+}
+
+.vm-icon {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.vm-card h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    color: #5C3D2E;
+    margin-bottom: 15px;
+}
+
+.vm-card p {
+    color: #6E584B;
+    line-height: 1.8;
+}
+
+.vm-card ul {
+    text-align: left;
+    padding-left: 20px;
+    color: #6E584B;
+}
+
+.vm-card li {
+    margin-bottom: 10px;
+    line-height: 1.7;
+}
+
+/* OBJECTIVES */
+.objective-section {
+    padding: 65px 0;
+}
+
+.objective-list {
+    max-width: 900px;
+    margin: auto;
+}
+
+.objective-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    background-color: #FFFFFF;
+    border: 1px solid #E2D3C1;
+    padding: 22px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+}
+
+.objective-number {
+    min-width: 42px;
+    height: 42px;
+    background-color: #A06A42;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.objective-item p {
+    color: #6E584B;
+    line-height: 1.8;
+}
+
+/* UNIQUE SELLING PROPOSITION */
+.usp-section {
+    background-color: #EADCC9;
+    padding: 65px 0;
+}
+
+.usp-grid {
+    display: flex;
+    gap: 25px;
+}
+
+.usp-card {
+    flex: 1;
+    background-color: #FFFFFF;
+    border: 1px solid #E2D3C1;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.usp-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.usp-content {
+    padding: 20px;
+}
+
+.usp-content h3 {
+    font-family: Georgia, serif;
+    color: #5C3D2E;
+    margin-bottom: 10px;
+}
+
+.usp-content p {
+    font-size: 14px;
+    color: #6E584B;
+    line-height: 1.8;
+}
+
+/* CORE VALUES */
+.values-section {
+    padding: 65px 0;
+}
+
+.values-grid {
+    display: flex;
+    gap: 20px;
+}
+
+.value-card {
+    flex: 1;
+    background-color: #FFFFFF;
+    border: 1px solid #E2D3C1;
+    border-radius: 12px;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+.value-icon {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.value-card h3 {
+    font-family: Georgia, serif;
+    color: #5C3D2E;
+    margin-bottom: 10px;
+}
+
+.value-card p {
+    font-size: 13px;
+    color: #6E584B;
+    line-height: 1.8;
+}
+
+/* CLOSING BANNER */
+.closing-section {
+    padding: 20px 0 60px;
+}
+
+.closing-box {
+    background-color: #EADCC9;
+    padding: 40px 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.closing-box h2 {
+    font-family: Georgia, serif;
+    color: #5C3D2E;
+    margin-bottom: 10px;
+}
+
+.closing-box p {
+    color: #6E584B;
+    margin-bottom: 20px;
+}
+
+/* FOOTER - SAME AS HOMEPAGE */
+.footer {
+    background-color: #25160E;
+    color: #EADCC9;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 14px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    .nav-flex {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero-flex,
+    .offer-flex,
+    .vm-grid,
+    .usp-grid,
+    .values-grid {
+        flex-direction: column;
+    }
+
+    .hero-text {
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 36px;
+    }
+
+    .hero-image img {
+        height: 260px;
+    }
+
+    .offer-image img {
+        height: 250px;
+    }
+
+    .section-title {
+        font-size: 27px;
+    }
+
+    .usp-card {
+        width: 100%;
+    }
+
+    .value-card {
+        width: 100%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- 1. NAVIGATION BAR -->
+<header class="navbar">
+    <div class="container nav-flex">
+
+        <a href="index.html" class="logo-box">
+            <img src="logo.jpeg"
+            alt="Logo Cozy Cafe"
+            class="logo-img"
+            onerror="this.style.display='none'">
+
+            <span>Cozy Cafe</span>
+        </a>
+
+        <nav class="nav-menu">
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html" class="active">About Us</a>
+
+            <a href="menu.html">Menu</a>
+
+            <a href="promotions.html">Promotions</a>
+
+            <a href="booking.html" class="btn-book">
+                Book Celebration
+            </a>
+
+        </nav>
+    </div>
+</header>
+
+
+<!-- 2. ABOUT US HERO -->
+<section class="about-hero">
+
+    <div class="container hero-flex">
+
+        <div class="hero-text">
+
+            <p class="tag">
+                ABOUT US • COFFEE & BLOOMS
+            </p>
+
+            <h1>
+                Get to Know<br>
+                Cozy Cafe.
+            </h1>
+
+            <p>
+                More than just a cafe, Cozy Cafe is a
+                peaceful place where coffee, nature
+                and happiness come together.
+
+                Discover our story, values and passion
+                for creating memorable experiences.
+            </p>
+
+            <a href="#introduction" class="btn-primary">
+                Discover Our Story
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+            src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80"
+            alt="Cozy Cafe Interior">
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- 3. INTRODUCTION -->
+<section class="intro-section" id="introduction">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Our Story
+        </h2>
+
+        <p class="section-subtitle">
+            A little place filled with warmth and happiness.
+        </p>
+
+        <div class="intro-content">
+
+            <p>
+                Cozy Cafe, carrying the tagline
+                <strong>"Coffee & Blooms,"</strong>
+                is a nature-inspired, welcoming cafe
+                designed as a peaceful retreat from
+                the hustle and bustle of daily life.
+            </p>
+
+            <p>
+                Founded in 2026, our cafe blends
+                warm, earthy tones with floral elements
+                to create a relaxing, home-like atmosphere.
+                Whether you are catching up with friends,
+                studying, or working remotely, Cozy Cafe
+                offers a comforting space to unwind and connect.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- 4. OUR OFFERINGS -->
+<section class="offer-section">
+
+    <div class="container offer-flex">
+
+        <div class="offer-image">
+
+            <img
+            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80"
+            alt="Coffee and Cafe">
+
+        </div>
+
+        <div class="offer-text">
+
+            <p class="tag">WHAT WE OFFER</p>
+
+            <h2>
+                Made with Love,<br>
+                Served with Care.
+            </h2>
+
+            <p>
+                We specialize in handcrafted specialty
+                coffees, refreshing non-coffee beverages,
+                and a curated selection of freshly baked
+                pastries.
+
+                Every drink and pastry is made daily
+                using quality ingredients to ensure
+                consistent flavor and freshness in
+                every bite and sip.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- 5. VISION AND MISSION -->
+<section class="vm-section" id="vision">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Our Vision & Mission
+        </h2>
+
+        <p class="section-subtitle">
+            The purpose and commitment behind everything we do.
+        </p>
+
+        <div class="vm-grid">
+
+            <!-- VISION -->
+            <div class="vm-card">
+
+                <div class="vm-icon">🌿</div>
+
+                <h3>Our Vision</h3>
+
+                <p>
+                    To become the leading community cafe
+                    known for its calming atmosphere,
+                    quality beverages, and freshly baked
+                    pastries that bring people together.
+                </p>
+
+            </div>
+
+            <!-- MISSION -->
+            <div class="vm-card">
+
+                <div class="vm-icon">☕</div>
+
+                <h3>Our Mission</h3>
+
+                <ul>
+
+                    <li>
+                        To serve high-quality coffee,
+                        beverages, and freshly baked
+                        pastries at affordable prices.
+                    </li>
+
+                    <li>
+                        To provide a warm, comfortable,
+                        and clean environment suitable
+                        for relaxation, study, and
+                        casual meetings.
+                    </li>
+
+                    <li>
+                        To deliver friendly, attentive,
+                        and efficient customer service
+                        that makes every guest feel at home.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- 6. OBJECTIVES -->
+<section class="objective-section" id="objectives">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Our Objectives
+        </h2>
+
+        <p class="section-subtitle">
+            Our goals for building a better cafe experience.
+        </p>
+
+        <div class="objective-list">
+
+            <div class="objective-item">
+
+                <div class="objective-number">01</div>
+
+                <p>
+                    To achieve at least a 90% customer
+                    satisfaction rating through consistent
+                    product quality and service excellence.
+                </p>
+
+            </div>
+
+            <div class="objective-item">
+
+                <div class="objective-number">02</div>
+
+                <p>
+                    To build a loyal customer base among
+                    [university students / office workers /
+                    local residents] within the first six
+                    months of operation.
+                </p>
+
+            </div>
+
+            <div class="objective-item">
+
+                <div class="objective-number">03</div>
+
+                <p>
+                    To introduce at least two seasonal
+                    drink and pastry specials every quarter
+                    to keep our menu exciting and attract
+                    new customers.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- 7. UNIQUE SELLING PROPOSITION -->
+<section class="usp-section" id="usp">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            What Makes Us Special?
+        </h2>
+
+        <p class="section-subtitle">
+            Discover what makes Cozy Cafe different.
+        </p>
+
+        <div class="usp-grid">
+
+            <!-- USP 1 -->
+            <div class="usp-card">
+
+                <img
+                src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=600&q=80"
+                alt="Cozy Cafe Ambience">
+
+                <div class="usp-content">
+
+                    <h3>🌸 Coffee & Blooms Ambience</h3>
+
+                    <p>
+                        A soothing interior featuring
+                        warm earth tones, botanical accents,
+                        and cozy seating that offers both
+                        visual comfort and aesthetic photo spots.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- USP 2 -->
+            <div class="usp-card">
+
+                <img
+                src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=600&q=80"
+                alt="Productivity Friendly Space">
+
+                <div class="usp-content">
+
+                    <h3>💻 Productivity-Friendly Space</h3>
+
+                    <p>
+                        Equipped with high-speed Wi-Fi
+                        and accessible power outlets,
+                        making it an ideal spot for
+                        students and remote workers.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- USP 3 -->
+            <div class="usp-card">
+
+                <img
+                src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80"
+                alt="Freshly Baked Pastries">
+
+                <div class="usp-content">
+
+                    <h3>🥐 Baked Fresh Daily</h3>
+
+                    <p>
+                        All pastries are freshly baked
+                        in small batches every morning
+                        using natural ingredients to
+                        guarantee peak freshness and crispness.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- 8. CORE VALUES -->
+<section class="values-section" id="values">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Our Core Values
+        </h2>
+
+        <p class="section-subtitle">
+            The principles that define who we are.
+        </p>
+
+        <div class="values-grid">
+
+            <div class="value-card">
+
+                <div class="value-icon">🌿</div>
+
+                <h3>Comfort</h3>
+
+                <p>
+                    Prioritizing a peaceful and inviting
+                    environment where guests feel
+                    relaxed and valued.
+                </p>
+
+            </div>
+
+
+            <div class="value-card">
+
+                <div class="value-icon">☕</div>
+
+                <h3>Quality</h3>
+
+                <p>
+                    Maintaining high standards in
+                    sourcing coffee beans and
+                    baking fresh pastries.
+                </p>
+
+            </div>
+
+
+            <div class="value-card">
+
+                <div class="value-icon">🤎</div>
+
+                <h3>Hospitality</h3>
+
+                <p>
+                    Greeting and serving every
+                    customer with genuine warmth
+                    and care.
+                </p>
+
+            </div>
+
+
+            <div class="value-card">
+
+                <div class="value-icon">✨</div>
+
+                <h3>Cleanliness</h3>
+
+                <p>
+                    Upholding strict hygiene standards
+                    across our kitchen, counter,
+                    and dining areas.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- 9. CLOSING BANNER -->
+<section class="closing-section">
+
+    <div class="container closing-box">
+
+        <h2>
+            A Place to Unwind, A Place to Belong.
+        </h2>
+
+        <p>
+            We look forward to welcoming you to Cozy Cafe.
+            Come for the coffee, stay for the blooms.
+        </p>
+
+        <a href="booking.html" class="btn-primary">
+            Book Your Celebration
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- 10. FOOTER - SAME AS HOMEPAGE -->
+<footer class="footer">
+
+    <div class="container">
+
+        <p>
+            <strong>Penafian Akademik:</strong>
+            Laman web ini dibina untuk tugasan kursus IMD318 sahaja.
+        </p>
+
+        <p>
+            &copy; <span id="tahun"></span>
+            Cozy Cafe Sungai Petani. Hak Cipta Terpelihara.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+<script>
+    document.getElementById("tahun").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
