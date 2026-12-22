@@ -4,8 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Cozy Cafe | About Us</title>
 
+<title>Cozy Cafe | About Us</title>
+<!--ni utk letak tajuk tab kan kita bukak website, nak bgi dia tajuk apa dkt atas tab tuh--!>
 <style>
 
 
@@ -118,10 +119,10 @@ z-index: 1000;
 	background-color: #A06A42;
 }
 
-/* ni untuk kita tajuk bagi center, warna */
+/* ni untuk kita tajuk bagi center, warna yg "about us"*/
 .hero-h1 {
 	color: white;
-	font-family: serif;
+	font-family: Georgia, serif;
 	font size: 30px;
 	text-align:center;
 }
@@ -129,15 +130,17 @@ z-index: 1000;
 /* untuk about us punya citah */
 .about-bout {
 	padding: 60px;
+
 }
 
+/* kna standardized, kalau sini abouty..bwh ii dia kene abouty jugak */
 .abouty-flex {
 	display:flex;
 	align-items: center;
 	gap: 40px;
 }
 
-.about-text {
+.abouty-text {
 	flex:1
 }
 
@@ -153,19 +156,21 @@ z-index: 1000;
 	font-size: 44px;
 	color: #5C3D2E;
 	line-height: 1.2;
-	margin-bottom: 18px;
-}
+	margin-bottom: 15px;
 
+}
+/* justify tu nk bgi content tu comei ii */
 .abouty-text p {
 	color: #6E584B;
 	margin-bottom: 20px;
+	text-align:justify;
 }
 
-.about-image {
+.abouty-image {
 	flex: 1;
 }
 
-.about-image img{
+.abouty-image img{
 	width: 100%;
 	height: 320px;
 	object-fit: cover;
@@ -203,15 +208,18 @@ z-index: 1000;
 /* ni text yg dkt offer yg as heading 2 */
 .offer-text h2 {
 	font-family: Georgia, serif;
-	font-size: 32px;
+	font-size: 44px;
 	color: #5C3D2E;
+	line-height: 1.2;
 	margin-bottom: 15px;
 }
 /* ni utk deisgn paragraph section offers */
 .offer-text p {
 	color: #6E584B;
 	line-height: 1.9;
+	text-align: justify;
 }
+
 
 /* ni utnuk location n ctc tuh */
 .contact-section {
@@ -276,10 +284,12 @@ astu kene la ada iframe ni utk sizing maps tu nk duduk cenna*/
     }
 
     /* ni mcm responsive css */
-    @media (max-width: 768px) {
-      .nav-flex, .hero-flex, .card-grid, .info-grid {
+ @media (max-width: 768px) {
+    .nav-flex, .abouty-flex, .offer-flex {
         flex-direction: column;
         text-align: center;
+    }
+}
       }
     }
 
@@ -332,11 +342,11 @@ astu kene la ada iframe ni utk sizing maps tu nk duduk cenna*/
 
 	<div class="container abouty-flex">
 
-	<div class="about-text">
+	<div class="abouty-text">
 
-		<p class="name">
+		<div class="name">
                 ABOUT US • COFFEE & BLOOMS
-		</p>
+		</div>
 
 		<h1>
 		Get to Know<br>
@@ -355,7 +365,7 @@ astu kene la ada iframe ni utk sizing maps tu nk duduk cenna*/
 		</p>
 
 	</div>
-		<div class= "about-image">
+		<div class= "abouty-image">
 
 		<img src="suasana.jpeg"
 		alt="ni kata suasana">
@@ -374,7 +384,7 @@ astu kene la ada iframe ni utk sizing maps tu nk duduk cenna*/
 	</div>
 
 	<div class="offer-text">
-		<p class= "name">HA NI KAMI OFFER NI </p>
+		<div class= "name">HA NI KAMI OFFER NI </div>
 
 		<h2>
 			Made with Love,
