@@ -285,9 +285,22 @@ astu kene la ada iframe ni utk sizing maps tu nk duduk cenna*/
 
     /* ni mcm responsive css */
  @media (max-width: 768px) {
-    .nav-flex, .abouty-flex, .offer-flex {
+    .nav-flex {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .abouty-flex, .offer-flex {
         flex-direction: column;
-        text-align: center;
+        gap: 20px;
+    }
+
+    .about-bout {
+        padding: 25px;
+    }
+
+    .abouty-image img {
+        height: 250px;
     }
 }
       }
