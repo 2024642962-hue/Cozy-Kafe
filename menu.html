@@ -7,272 +7,6 @@
   <meta name="description" content="Drinks and desserts menu at Cozy Cafe, Sungai Petani. Autumn-themed coffee, signature drinks and floral desserts.">
   <link rel="stylesheet" href="css/menu.css">
 </head>
-<style>
-  <!-- BAHAGIAN CSS (GAYA & WARNA) DIGABUNG TERUS DI SINI -->
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      background-color: #FAF7F2; /* Warna krim lembut */
-      color: #3B281E;            /* Warna tulisan coklat gelap */
-      line-height: 1.6;
-    }
-
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
-
-    img {
-      max-width: 100%;
-      display: block;
-    }
-
-    .container {
-      width: 90%;
-      max-width: 1100px;
-      margin: 0 auto;
-    }
-
-    /* Navigasi Atas */
-    .navbar {
-      background-color: #FFFFFF;
-      border-bottom: 1px solid #E2D3C1;
-      padding: 15px 0;
-    }
-
-    .nav-flex {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .logo-box {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-family: Georgia, serif;
-      font-size: 22px;
-      font-weight: bold;
-      color: #5C3D2E;
-    }
-
-    .logo-img {
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      object-fit: cover;
-    }
-
-    .nav-menu {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-    }
-
-    .nav-menu a:hover,
-    .nav-menu a.active {
-      color: #A06A42;
-      font-weight: bold;
-    }
-
-    .btn-book {
-      background-color: #A06A42; /* Warna karamel */
-      color: #FFFFFF !important;
-      padding: 8px 18px;
-      border-radius: 25px;
-    }
-
-    /* Butang Umum */
-    .btn-primary {
-      display: inline-block;
-      background-color: #A06A42;
-      color: #FFFFFF;
-      padding: 12px 24px;
-      border-radius: 25px;
-      font-weight: bold;
-      margin-right: 10px;
-    }
-
-    .btn-outline {
-      display: inline-block;
-      border: 2px solid #5C3D2E;
-      color: #5C3D2E;
-      padding: 10px 22px;
-      border-radius: 25px;
-      font-weight: bold;
-    }
-
-    /* Hero Section */
-    .hero {
-      padding: 60px 0;
-    }
-
-    .hero-flex {
-      display: flex;
-      align-items: center;
-      gap: 40px;
-    }
-
-    .hero-text {
-      flex: 1;
-    }
-
-    .tag {
-      color: #C87D87; /* Dusty rose */
-      font-weight: bold;
-      font-size: 14px;
-      margin-bottom: 10px;
-    }
-
-    .hero-text h1 {
-      font-family: Georgia, serif;
-      font-size: 44px;
-      color: #5C3D2E;
-      line-height: 1.2;
-      margin-bottom: 15px;
-    }
-
-    .desc {
-      margin-bottom: 25px;
-      color: #6E584B;
-    }
-
-    .hero-image {
-      flex: 1;
-    }
-
-    .hero-image img {
-      border-radius: 15px;
-      border: 5px solid #FFFFFF;
-      width: 100%;
-      height: 360px;
-      object-fit: cover;
-    }
-
-    /* Menu Pilihan Ramai */
-    .menu-section {
-      padding: 50px 0;
-    }
-
-    .section-title {
-      font-family: Georgia, serif;
-      font-size: 32px;
-      color: #5C3D2E;
-      text-align: center;
-    }
-
-    .section-subtitle {
-      text-align: center;
-      color: #6E584B;
-      margin-bottom: 35px;
-    }
-
-    .card-grid {
-      display: flex;
-      gap: 25px;
-    }
-
-    .card {
-      flex: 1;
-      background-color: #FFFFFF;
-      border: 1px solid #E2D3C1;
-      border-radius: 12px;
-      overflow: hidden;
-    }
-
-    .card img {
-      width: 100%;
-      height: 200px;
-      object-fit: cover;
-    }
-
-    .card-content {
-      padding: 20px;
-    }
-
-    .card-content h3 {
-      font-family: Georgia, serif;
-      color: #5C3D2E;
-      margin-bottom: 8px;
-    }
-
-    .card-content p {
-      font-size: 14px;
-      color: #6E584B;
-      margin-bottom: 12px;
-    }
-
-    .price {
-      font-weight: bold;
-      color: #A06A42;
-    }
-
-    /* Banner Sambutan */
-    .banner-section {
-      padding: 30px 0 60px;
-    }
-
-    .banner-box {
-      background-color: #EADCC9;
-      padding: 40px 20px;
-      border-radius: 15px;
-      text-align: center;
-    }
-
-    .banner-box h2 {
-      font-family: Georgia, serif;
-      color: #5C3D2E;
-      margin-bottom: 10px;
-    }
-
-    .banner-box p {
-      margin-bottom: 20px;
-    }
-
-    /* Info Ringkas */
-    .info-section {
-      background-color: #FFFFFF;
-      border-top: 1px solid #E2D3C1;
-      padding: 35px 0;
-    }
-
-    .info-grid {
-      display: flex;
-      justify-content: space-between;
-      gap: 20px;
-    }
-
-    .info-grid h4 {
-      font-family: Georgia, serif;
-      color: #5C3D2E;
-      margin-bottom: 5px;
-    }
-
-    /* Footer */
-    .footer {
-      background-color: #25160E; /* Espresso gelap */
-      color: #EADCC9;
-      text-align: center;
-      padding: 25px 0;
-      font-size: 14px;
-    }
-
-    /* Supaya kemas di skrin telefon */
-    @media (max-width: 768px) {
-      .nav-flex, .hero-flex, .card-grid, .info-grid {
-        flex-direction: column;
-        text-align: center;
-      }
-    }
-  </style>
-</head>
-
 <body>
 
   <!-- NAVIGASI ATAS (sama dengan index.html, "Menu" ditanda active) -->
@@ -298,75 +32,121 @@
       <div class="container">
         <h1 class="section-title">Our Menu</h1>
         <p class="section-subtitle">Fresh coffee, signature drinks and floral desserts inspired by the autumn season.</p>
+
+        <div class="filter-bar" role="group" aria-label="Filter menu by category">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All (12)</button>
+          <button type="button" class="filter-btn" data-filter="signature" aria-pressed="false">Signature Drinks</button>
+          <button type="button" class="filter-btn" data-filter="hot" aria-pressed="false">Hot Drinks</button>
+          <button type="button" class="filter-btn" data-filter="cold" aria-pressed="false">Cold Drinks</button>
+          <button type="button" class="filter-btn" data-filter="desserts" aria-pressed="false">Desserts</button>
+        </div>
       </div>
     </section>
 
     <section class="menu-section">
       <div class="container">
 
-        <h2 class="menu-category-title">Signature Drinks</h2>
-        <ul class="menu-list">
-          <li class="menu-item">
-            <div class="menu-item-head"><h3>Rose &amp; Vanilla Latte</h3><span class="price">RM 14.90</span></div>
-            <p>Creamy espresso with a sweet vanilla smell and soft rose petals.</p>
-          </li>
-          <li class="menu-item">
-            <div class="menu-item-head"><h3>Strawberry Matcha</h3><span class="price">RM 15.90</span></div>
-            <p>A mix of fresh strawberry puree, full cream milk, and green matcha tea.</p>
-          </li>
-        </ul>
+        <div class="menu-category" data-category="signature">
+          <h2 class="menu-category-title">Signature Drinks</h2>
+          <ul class="menu-list">
+            <li class="menu-item menu-item--photo">
+              <img src="images/rose-vanilla-latte.jpg" alt="Rose and Vanilla Latte topped with dried rose petals" class="menu-thumb">
+              <div class="menu-item-body">
+                <div class="menu-item-head"><h3>Rose &amp; Vanilla Latte</h3><span class="price">RM 14.90</span></div>
+                <p>Creamy espresso with a sweet vanilla smell and soft rose petals.</p>
+              </div>
+            </li>
+            <li class="menu-item menu-item--photo">
+              <img src="images/strawberry-matcha.jpg" alt="Iced Strawberry Matcha layered with milk and green tea" class="menu-thumb">
+              <div class="menu-item-body">
+                <div class="menu-item-head"><h3>Strawberry Matcha</h3><span class="price">RM 15.90</span></div>
+                <p>A mix of fresh strawberry puree, full cream milk, and green matcha tea.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
 
-        <h2 class="menu-category-title">Hot Drinks</h2>
-        <ul class="menu-list">
-          <li class="menu-item">
-            <div class="menu-item-head"><h3>Espresso</h3><span class="price">RM 8.90</span></div>
-            <p>A strong, rich shot of freshly ground coffee.</p>
-          </li>
-          <li class="menu-item">
-            <div class="menu-item-head"><h3>Cafe Latte</h3><span class="price">RM 12.90</span></div>
-            <p>Smooth espresso with steamed milk and a light foam.</p>
-          </li>
-          <li class="menu-item">
-            <div class="menu-item-head"><h3>Hot Chocolate</h3><span class="price">RM 12.90</span></div>
-            <p>Thick chocolate blended with warm milk.</p>
-          </li>
-        </ul>
+        <div class="menu-category" data-category="hot">
+          <h2 class="menu-category-title">Hot Drinks</h2>
+          <ul class="menu-list">
+            <li class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-head"><h3>Espresso</h3><span class="price">RM 8.90</span></div>
+                <p>A strong, rich shot of freshly ground coffee.</p>
+              </div>
+            </li>
+            <li class="menu-item menu-item--photo">
+              <img src="images/cafe-latte.jpg" alt="Warm Cafe Latte with latte art in ceramic cup" class="menu-thumb">
+              <div class="menu-item-body">
+                <div class="menu-item-head"><h3>Cafe Latte</h3><span class="price">RM 12.90</span></div>
+                <p>Smooth espresso with steamed milk and a light foam.</p>
+              </div>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-head"><h3>Hot Chocolate</h3><span class="price">RM 12.90</span></div>
+                <p>Thick chocolate blended with warm milk.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
 
-        <h2 class="menu-category-title">Cold Drinks</h2>
-        <ul class="menu-list">
-          <li class="menu-item">
-            <div class="menu-item-head"><h3>Iced Americano</h3><span class="price">RM 10.90</span></div>
-            <p>Espresso over ice with chilled water.</p>
-          </li>
-          <li class="menu-item">
-            <div class="menu-item-head"><h3>Iced Latte</h3><span class="price">RM 13.90</span></div>
-            <p>Espresso with cold milk served over ice.</p>
-          </li>
-          <li class="menu-item">
-            <div class="menu-item-head"><h3>Lavender Lemonade</h3><span class="price">RM 12.90</span></div>
-            <p>Fresh lemon juice with a light lavender syrup.</p>
-          </li>
-        </ul>
+        <div class="menu-category" data-category="cold">
+          <h2 class="menu-category-title">Cold Drinks</h2>
+          <ul class="menu-list">
+            <li class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-head"><h3>Iced Americano</h3><span class="price">RM 10.90</span></div>
+                <p>Espresso over ice with chilled water.</p>
+              </div>
+            </li>
+            <li class="menu-item menu-item--photo">
+              <img src="images/iced-latte.jpg" alt="Iced Latte served in a clear glass over ice" class="menu-thumb">
+              <div class="menu-item-body">
+                <div class="menu-item-head"><h3>Iced Latte</h3><span class="price">RM 13.90</span></div>
+                <p>Espresso with cold milk served over ice.</p>
+              </div>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-head"><h3>Lavender Lemonade</h3><span class="price">RM 12.90</span></div>
+                <p>Fresh lemon juice with a light lavender syrup.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
 
-        <h2 class="menu-category-title">Desserts</h2>
-        <ul class="menu-list">
-          <li class="menu-item">
-            <div class="menu-item-head"><h3>Classic Floral Tiramisu</h3><span class="price">RM 10.50</span></div>
-            <p>Soft coffee-flavoured tiramisu cake decorated with dried flowers.</p>
-          </li>
-          <li class="menu-item">
-            <div class="menu-item-head"><h3>Chocolate Lava Cake</h3><span class="price">RM 12.90</span></div>
-            <p>Warm chocolate cake with a molten centre.</p>
-          </li>
-          <li class="menu-item">
-            <div class="menu-item-head"><h3>Butter Croissant</h3><span class="price">RM 8.50</span></div>
-            <p>Flaky, golden croissant baked with real butter.</p>
-          </li>
-          <li class="menu-item">
-            <div class="menu-item-head"><h3>Autumn Berry Cheesecake</h3><span class="price">RM 13.50</span></div>
-            <p>Creamy cheesecake topped with mixed berry sauce.</p>
-          </li>
-        </ul>
+        <div class="menu-category" data-category="desserts">
+          <h2 class="menu-category-title">Desserts</h2>
+          <ul class="menu-list">
+            <li class="menu-item menu-item--photo">
+              <img src="images/classic-floral-tiramisu.jpg" alt="Classic Floral Tiramisu dusted with cocoa and edible flowers" class="menu-thumb">
+              <div class="menu-item-body">
+                <div class="menu-item-head"><h3>Classic Floral Tiramisu</h3><span class="price">RM 10.50</span></div>
+                <p>Soft coffee-flavoured tiramisu cake decorated with dried flowers.</p>
+              </div>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-head"><h3>Chocolate Lava Cake</h3><span class="price">RM 12.90</span></div>
+                <p>Warm chocolate cake with a molten centre.</p>
+              </div>
+            </li>
+            <li class="menu-item menu-item--photo">
+              <img src="images/butter-croissant.jpg" alt="Golden flaky Butter Croissant on a ceramic plate" class="menu-thumb">
+              <div class="menu-item-body">
+                <div class="menu-item-head"><h3>Butter Croissant</h3><span class="price">RM 8.50</span></div>
+                <p>Flaky, golden croissant baked with real butter.</p>
+              </div>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-body">
+                <div class="menu-item-head"><h3>Autumn Berry Cheesecake</h3><span class="price">RM 13.50</span></div>
+                <p>Creamy cheesecake topped with mixed berry sauce.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
 
       </div>
     </section>
@@ -374,16 +154,36 @@
     <p class="menu-note">All prices are in Malaysian Ringgit (RM).</p>
   </main>
 
-  <!-- 6. FOOTER BAWAH -->
   <footer class="footer">
     <div class="container">
-      <p><strong>Penafian Akademik:</strong> This website is used for assigment IMD318 purpose only.</p>
-      <p>&copy; <span id="tahun"></span> Cozy Cafe Sungai Petani. All right reserved.</p>
+      <p><strong>Penafian Akademik:</strong> This website is used for assignment IMD318 purpose only.</p>
+      <p>&copy; <span id="tahun"></span> Cozy Cafe Sungai Petani. All rights reserved.</p>
     </div>
   </footer>
 
   <script>
     document.getElementById("tahun").textContent = new Date().getFullYear();
+
+    (function () {
+      const buttons = document.querySelectorAll(".filter-btn");
+      const categories = document.querySelectorAll(".menu-category");
+
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const selected = btn.dataset.filter;
+
+          categories.forEach((cat) => {
+            cat.hidden = selected !== "all" && cat.dataset.category !== selected;
+          });
+
+          buttons.forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle("is-active", active);
+            b.setAttribute("aria-pressed", String(active));
+          });
+        });
+      });
+    })();
   </script>
 
 </body>
