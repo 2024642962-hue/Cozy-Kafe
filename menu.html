@@ -1,107 +1,117 @@
 <!DOCTYPE html>
-<html lang="ms">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Menu | Cozy Kafe</title>
-  <meta name="description" content="Senarai menu minuman dan makanan di Cozy Kafe.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Cozy Cafe</title>
+  <meta name="description" content="Drinks and desserts menu at Cozy Cafe, Sungai Petani. Autumn-themed coffee, signature drinks and floral desserts.">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/menu.css">
 </head>
 <body>
 
-  <!-- HEADER + NAVIGASI: salin dari index.html supaya sama semua page -->
+  <!-- HEADER: if index.html uses different class names, copy its <header> block here instead -->
   <header class="site-header">
-    <a class="logo" href="index.html">Cozy Kafe</a>
-    <nav aria-label="Menu utama">
+    <a class="logo" href="index.html">
+      <img src="logo.jpeg" alt="Cozy Cafe logo" width="40" height="40">
+      Cozy Cafe
+    </a>
+    <nav aria-label="Main menu">
       <ul>
-        <li><a href="index.html">Utama</a></li>
-        <li><a href="about.html">Tentang Kami</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
         <li><a href="menu.html" aria-current="page">Menu</a></li>
-        <li><a href="news.html">Berita</a></li>
-        <li><a href="contact.html">Hubungi</a></li>
+        <li><a href="promotions.html">Promotions</a></li>
+        <li><a href="booking.html">Book Celebration</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
     <section class="menu-intro">
-      <h1>Menu Cozy Kafe</h1>
-      <p>Kopi, teh dan hidangan ringan untuk menemani waktu santai anda.</p>
+      <h1>Our Menu</h1>
+      <p>Fresh coffee, signature drinks and floral desserts inspired by the autumn season.</p>
     </section>
 
-    <section class="menu-category" aria-labelledby="minuman-panas">
-      <h2 id="minuman-panas">Minuman panas</h2>
+    <section class="menu-category" aria-labelledby="signature">
+      <h2 id="signature">Signature drinks</h2>
       <ul class="menu-list">
         <li class="menu-item">
-          <div class="menu-item-head"><h3>Kopi O</h3><span class="price">RM 4.50</span></div>
-          <p>Kopi hitam pekat tanpa susu.</p>
+          <div class="menu-item-head"><h3>Rose &amp; Vanilla Latte</h3><span class="price">RM 14.90</span></div>
+          <p>Creamy espresso with a sweet vanilla smell and soft rose petals.</p>
         </li>
         <li class="menu-item">
-          <div class="menu-item-head"><h3>Latte</h3><span class="price">RM 8.50</span></div>
-          <p>Espresso bersama susu berbuih.</p>
-        </li>
-        <li class="menu-item">
-          <div class="menu-item-head"><h3>Teh Tarik</h3><span class="price">RM 4.00</span></div>
-          <p>Teh susu yang ditarik hingga berbuih.</p>
-        </li>
-        <li class="menu-item">
-          <div class="menu-item-head"><h3>Coklat Panas</h3><span class="price">RM 7.00</span></div>
-          <p>Coklat pekat dengan susu panas.</p>
+          <div class="menu-item-head"><h3>Strawberry Matcha</h3><span class="price">RM 15.90</span></div>
+          <p>A mix of fresh strawberry puree, full cream milk, and green matcha tea.</p>
         </li>
       </ul>
     </section>
 
-    <section class="menu-category" aria-labelledby="minuman-sejuk">
-      <h2 id="minuman-sejuk">Minuman sejuk</h2>
+    <section class="menu-category" aria-labelledby="hot-drinks">
+      <h2 id="hot-drinks">Hot drinks</h2>
       <ul class="menu-list">
         <li class="menu-item">
-          <div class="menu-item-head"><h3>Ais Kopi Susu</h3><span class="price">RM 7.00</span></div>
-          <p>Kopi bersama susu dan ais.</p>
+          <div class="menu-item-head"><h3>Espresso</h3><span class="price">RM 8.90</span></div>
+          <p>A strong, rich shot of freshly ground coffee.</p>
         </li>
         <li class="menu-item">
-          <div class="menu-item-head"><h3>Ais Latte</h3><span class="price">RM 9.00</span></div>
-          <p>Espresso dan susu sejuk di atas ais.</p>
+          <div class="menu-item-head"><h3>Cafe Latte</h3><span class="price">RM 12.90</span></div>
+          <p>Smooth espresso with steamed milk and a light foam.</p>
         </li>
         <li class="menu-item">
-          <div class="menu-item-head"><h3>Teh O Ais Limau</h3><span class="price">RM 4.50</span></div>
-          <p>Teh o sejuk dengan perahan limau.</p>
-        </li>
-        <li class="menu-item">
-          <div class="menu-item-head"><h3>Coklat Ais</h3><span class="price">RM 8.00</span></div>
-          <p>Coklat sejuk yang manis dan pekat.</p>
+          <div class="menu-item-head"><h3>Hot Chocolate</h3><span class="price">RM 12.90</span></div>
+          <p>Thick chocolate blended with warm milk.</p>
         </li>
       </ul>
     </section>
 
-    <section class="menu-category" aria-labelledby="makanan">
-      <h2 id="makanan">Makanan</h2>
+    <section class="menu-category" aria-labelledby="cold-drinks">
+      <h2 id="cold-drinks">Cold drinks</h2>
       <ul class="menu-list">
         <li class="menu-item">
-          <div class="menu-item-head"><h3>Roti Bakar Kaya</h3><span class="price">RM 5.00</span></div>
-          <p>Roti bakar rangup dengan kaya dan mentega.</p>
+          <div class="menu-item-head"><h3>Iced Americano</h3><span class="price">RM 10.90</span></div>
+          <p>Espresso over ice with chilled water.</p>
         </li>
         <li class="menu-item">
-          <div class="menu-item-head"><h3>Kek Coklat</h3><span class="price">RM 8.50</span></div>
-          <p>Sepotong kek coklat lembap.</p>
+          <div class="menu-item-head"><h3>Iced Latte</h3><span class="price">RM 13.90</span></div>
+          <p>Espresso with cold milk served over ice.</p>
         </li>
         <li class="menu-item">
-          <div class="menu-item-head"><h3>Nasi Lemak Ayam Goreng</h3><span class="price">RM 9.50</span></div>
-          <p>Nasi lemak dengan ayam goreng dan sambal.</p>
-        </li>
-        <li class="menu-item">
-          <div class="menu-item-head"><h3>Sandwic Telur</h3><span class="price">RM 6.50</span></div>
-          <p>Sandwic isi telur mayonis.</p>
+          <div class="menu-item-head"><h3>Lavender Lemonade</h3><span class="price">RM 12.90</span></div>
+          <p>Fresh lemon juice with a light lavender syrup.</p>
         </li>
       </ul>
     </section>
 
-    <p class="menu-note">Harga dalam Ringgit Malaysia. Cozy Kafe ialah kafe rekaan untuk projek IMD318.</p>
+    <section class="menu-category" aria-labelledby="desserts">
+      <h2 id="desserts">Desserts</h2>
+      <ul class="menu-list">
+        <li class="menu-item">
+          <div class="menu-item-head"><h3>Classic Floral Tiramisu</h3><span class="price">RM 10.50</span></div>
+          <p>Soft coffee-flavoured tiramisu cake decorated with dried flowers.</p>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-head"><h3>Chocolate Lava Cake</h3><span class="price">RM 12.90</span></div>
+          <p>Warm chocolate cake with a molten centre.</p>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-head"><h3>Butter Croissant</h3><span class="price">RM 8.50</span></div>
+          <p>Flaky, golden croissant baked with real butter.</p>
+        </li>
+        <li class="menu-item">
+          <div class="menu-item-head"><h3>Autumn Berry Cheesecake</h3><span class="price">RM 13.50</span></div>
+          <p>Creamy cheesecake topped with mixed berry sauce.</p>
+        </li>
+      </ul>
+    </section>
+
+    <p class="menu-note">All prices are in Malaysian Ringgit (RM).</p>
   </main>
 
-  <!-- FOOTER: salin dari index.html -->
+  <!-- FOOTER: if index.html uses different class names, copy its <footer> block here instead -->
   <footer class="site-footer">
-    <p>&copy; 2026 Cozy Kafe. Kafe rekaan untuk projek pelajar.</p>
+    <p><strong>Academic Disclaimer:</strong> This website is a fictional project used for assignment IMD318 purposes only.</p>
+    <p>&copy; Cozy Cafe Sungai Petani. All rights reserved.</p>
   </footer>
 
 </body>
