@@ -51,11 +51,15 @@ img {
   color: #5C3D2E;
 }
 
+.logo-box img,
 .logo-img {
-  width: 42px;
-  height: 42px;
+  width: 36px;
+  height: 36px;
+  max-width: 36px;
+  max-height: 36px;
   border-radius: 50%;
   object-fit: cover;
+  flex-shrink: 0;
 }
 
 .nav-menu {
