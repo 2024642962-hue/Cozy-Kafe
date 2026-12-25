@@ -5,114 +5,120 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Menu | Cozy Cafe</title>
   <meta name="description" content="Drinks and desserts menu at Cozy Cafe, Sungai Petani. Autumn-themed coffee, signature drinks and floral desserts.">
-  <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/menu.css">
 </head>
 <body>
 
-  <!-- HEADER: if index.html uses different class names, copy its <header> block here instead -->
-  <header class="site-header">
-    <a class="logo" href="index.html">
-      <img src="logo.jpeg" alt="Cozy Cafe logo" width="40" height="40">
-      Cozy Cafe
-    </a>
-    <nav aria-label="Main menu">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="menu.html" aria-current="page">Menu</a></li>
-        <li><a href="promotions.html">Promotions</a></li>
-        <li><a href="booking.html">Book Celebration</a></li>
-      </ul>
-    </nav>
+  <!-- NAVIGASI ATAS (sama dengan index.html, "Menu" ditanda active) -->
+  <header class="navbar">
+    <div class="container nav-flex">
+      <a href="index.html" class="logo-box">
+        <img src="logo.jpeg" alt="Cozy Cafe logo" class="logo-img" onerror="this.style.display='none'">
+        <span>Cozy Cafe</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html" class="active" aria-current="page">Menu</a>
+        <a href="promotions.html">Promotions</a>
+        <a href="booking.html" class="btn-book">Book Celebration</a>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <section class="menu-intro">
-      <h1>Our Menu</h1>
-      <p>Fresh coffee, signature drinks and floral desserts inspired by the autumn season.</p>
+    <section class="page-title-section">
+      <div class="container">
+        <h1 class="section-title">Our Menu</h1>
+        <p class="section-subtitle">Fresh coffee, signature drinks and floral desserts inspired by the autumn season.</p>
+      </div>
     </section>
 
-    <section class="menu-category" aria-labelledby="signature">
-      <h2 id="signature">Signature drinks</h2>
-      <ul class="menu-list">
-        <li class="menu-item">
-          <div class="menu-item-head"><h3>Rose &amp; Vanilla Latte</h3><span class="price">RM 14.90</span></div>
-          <p>Creamy espresso with a sweet vanilla smell and soft rose petals.</p>
-        </li>
-        <li class="menu-item">
-          <div class="menu-item-head"><h3>Strawberry Matcha</h3><span class="price">RM 15.90</span></div>
-          <p>A mix of fresh strawberry puree, full cream milk, and green matcha tea.</p>
-        </li>
-      </ul>
-    </section>
+    <section class="menu-section">
+      <div class="container">
 
-    <section class="menu-category" aria-labelledby="hot-drinks">
-      <h2 id="hot-drinks">Hot drinks</h2>
-      <ul class="menu-list">
-        <li class="menu-item">
-          <div class="menu-item-head"><h3>Espresso</h3><span class="price">RM 8.90</span></div>
-          <p>A strong, rich shot of freshly ground coffee.</p>
-        </li>
-        <li class="menu-item">
-          <div class="menu-item-head"><h3>Cafe Latte</h3><span class="price">RM 12.90</span></div>
-          <p>Smooth espresso with steamed milk and a light foam.</p>
-        </li>
-        <li class="menu-item">
-          <div class="menu-item-head"><h3>Hot Chocolate</h3><span class="price">RM 12.90</span></div>
-          <p>Thick chocolate blended with warm milk.</p>
-        </li>
-      </ul>
-    </section>
+        <h2 class="menu-category-title">Signature Drinks</h2>
+        <ul class="menu-list">
+          <li class="menu-item">
+            <div class="menu-item-head"><h3>Rose &amp; Vanilla Latte</h3><span class="price">RM 14.90</span></div>
+            <p>Creamy espresso with a sweet vanilla smell and soft rose petals.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-head"><h3>Strawberry Matcha</h3><span class="price">RM 15.90</span></div>
+            <p>A mix of fresh strawberry puree, full cream milk, and green matcha tea.</p>
+          </li>
+        </ul>
 
-    <section class="menu-category" aria-labelledby="cold-drinks">
-      <h2 id="cold-drinks">Cold drinks</h2>
-      <ul class="menu-list">
-        <li class="menu-item">
-          <div class="menu-item-head"><h3>Iced Americano</h3><span class="price">RM 10.90</span></div>
-          <p>Espresso over ice with chilled water.</p>
-        </li>
-        <li class="menu-item">
-          <div class="menu-item-head"><h3>Iced Latte</h3><span class="price">RM 13.90</span></div>
-          <p>Espresso with cold milk served over ice.</p>
-        </li>
-        <li class="menu-item">
-          <div class="menu-item-head"><h3>Lavender Lemonade</h3><span class="price">RM 12.90</span></div>
-          <p>Fresh lemon juice with a light lavender syrup.</p>
-        </li>
-      </ul>
-    </section>
+        <h2 class="menu-category-title">Hot Drinks</h2>
+        <ul class="menu-list">
+          <li class="menu-item">
+            <div class="menu-item-head"><h3>Espresso</h3><span class="price">RM 8.90</span></div>
+            <p>A strong, rich shot of freshly ground coffee.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-head"><h3>Cafe Latte</h3><span class="price">RM 12.90</span></div>
+            <p>Smooth espresso with steamed milk and a light foam.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-head"><h3>Hot Chocolate</h3><span class="price">RM 12.90</span></div>
+            <p>Thick chocolate blended with warm milk.</p>
+          </li>
+        </ul>
 
-    <section class="menu-category" aria-labelledby="desserts">
-      <h2 id="desserts">Desserts</h2>
-      <ul class="menu-list">
-        <li class="menu-item">
-          <div class="menu-item-head"><h3>Classic Floral Tiramisu</h3><span class="price">RM 10.50</span></div>
-          <p>Soft coffee-flavoured tiramisu cake decorated with dried flowers.</p>
-        </li>
-        <li class="menu-item">
-          <div class="menu-item-head"><h3>Chocolate Lava Cake</h3><span class="price">RM 12.90</span></div>
-          <p>Warm chocolate cake with a molten centre.</p>
-        </li>
-        <li class="menu-item">
-          <div class="menu-item-head"><h3>Butter Croissant</h3><span class="price">RM 8.50</span></div>
-          <p>Flaky, golden croissant baked with real butter.</p>
-        </li>
-        <li class="menu-item">
-          <div class="menu-item-head"><h3>Autumn Berry Cheesecake</h3><span class="price">RM 13.50</span></div>
-          <p>Creamy cheesecake topped with mixed berry sauce.</p>
-        </li>
-      </ul>
+        <h2 class="menu-category-title">Cold Drinks</h2>
+        <ul class="menu-list">
+          <li class="menu-item">
+            <div class="menu-item-head"><h3>Iced Americano</h3><span class="price">RM 10.90</span></div>
+            <p>Espresso over ice with chilled water.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-head"><h3>Iced Latte</h3><span class="price">RM 13.90</span></div>
+            <p>Espresso with cold milk served over ice.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-head"><h3>Lavender Lemonade</h3><span class="price">RM 12.90</span></div>
+            <p>Fresh lemon juice with a light lavender syrup.</p>
+          </li>
+        </ul>
+
+        <h2 class="menu-category-title">Desserts</h2>
+        <ul class="menu-list">
+          <li class="menu-item">
+            <div class="menu-item-head"><h3>Classic Floral Tiramisu</h3><span class="price">RM 10.50</span></div>
+            <p>Soft coffee-flavoured tiramisu cake decorated with dried flowers.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-head"><h3>Chocolate Lava Cake</h3><span class="price">RM 12.90</span></div>
+            <p>Warm chocolate cake with a molten centre.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-head"><h3>Butter Croissant</h3><span class="price">RM 8.50</span></div>
+            <p>Flaky, golden croissant baked with real butter.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item-head"><h3>Autumn Berry Cheesecake</h3><span class="price">RM 13.50</span></div>
+            <p>Creamy cheesecake topped with mixed berry sauce.</p>
+          </li>
+        </ul>
+
+      </div>
     </section>
 
     <p class="menu-note">All prices are in Malaysian Ringgit (RM).</p>
   </main>
 
-  <!-- FOOTER: if index.html uses different class names, copy its <footer> block here instead -->
-  <footer class="site-footer">
-    <p><strong>Academic Disclaimer:</strong> This website is a fictional project used for assignment IMD318 purposes only.</p>
-    <p>&copy; Cozy Cafe Sungai Petani. All rights reserved.</p>
+  <!-- FOOTER (sama dengan index.html) -->
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Penafian Akademik:</strong> This website is used for assignment IMD318 purpose only.</p>
+      <p>&copy; <span id="tahun"></span> Cozy Cafe Sungai Petani. All rights reserved.</p>
+    </div>
   </footer>
+
+  <script>
+    document.getElementById("tahun").textContent = new Date().getFullYear();
+  </script>
 
 </body>
 </html>
