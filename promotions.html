@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cozy Cafe | Promotions</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 0; background: #FAF7F2; color: #3B281E; }
+  a { text-decoration: none; color: inherit; }
+
+  /* Navbar */
+  .nav { background: #fff; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #E2D3C1; flex-wrap: wrap; gap: 10px; }
+  .logo { font-family: Georgia, serif; font-size: 20px; font-weight: bold; color: #5C3D2E; display: flex; align-items: center; gap: 8px; }
+  .logo img { width: 35px; height: 35px; border-radius: 50%; object-fit: cover; }
+  .links { display: flex; gap: 15px; align-items: center; font-size: 14px; flex-wrap: wrap; }
+  .links a.active { color: #A06A42; font-weight: bold; border-bottom: 2px solid #A06A42; }
+  .btn { background: #A06A42; color: #fff; padding: 7px 14px; border-radius: 20px; font-weight: bold; border: none; cursor: pointer; }
+
+  /* Banner */
+  .banner { background: #5C3D2E; color: #fff; text-align: center; padding: 35px 15px; }
+  .banner h1 { font-family: Georgia, serif; margin: 0 0 5px; }
+
+  /* Cards */
+  .wrap { max-width: 850px; margin: 30px auto; padding: 0 15px; }
+  .card { background: #fff; border-radius: 10px; display: flex; overflow: hidden; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card img { width: 220px; height: 160px; object-fit: cover; }
+  .info { padding: 15px 20px; }
+  .tag { background: #A06A42; color: #fff; font-size: 11px; padding: 3px 8px; border-radius: 12px; font-weight: bold; }
+  .info h3 { margin: 8px 0 4px; color: #5C3D2E; }
+  .info p { margin: 4px 0; font-size: 14px; }
+  .price { font-size: 18px; font-weight: bold; color: #A06A42; }
+  .old { font-size: 13px; color: #888; text-decoration: line-through; margin-left: 6px; }
+
+  /* Promo Code */
+  .coupon { background: #fff; border: 2px dashed #A06A42; border-radius: 10px; text-align: center; padding: 20px; margin: 25px 0; }
+
+  /* Footer */
+  footer { background: #25160E; color: #EADCC9; text-align: center; padding: 18px; font-size: 12px; margin-top: 30px; }
+
+  /* Telefon */
+  @media (max-width: 600px) {
+    .card { flex-direction: column; }
+    .card img { width: 100%; }
+  }
+</style>
+</head>
+<body>
+
+  <!-- Menu Atas -->
+  <header class="nav">
+    <a href="index.html" class="logo">
+      <img src="logo.jpeg" alt="Logo" onerror="this.style.display='none'"> Cozy Cafe
+    </a>
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="menu.html">Menu</a>
+      <a href="promotions.html" class="active">Promotions</a>
+      <a href="booking.html" class="btn">Book Celebration</a>
+    </nav>
+  </header>
+
+  <!-- Banner -->
+  <div class="banner">
+    <h1>Latest Promotions & Events</h1>
+    <p>Special Autumn Offers & Celebration Deals</p>
+  </div>
+
+  <!-- 4 Kad Promosi -->
+  <div class="wrap">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500" alt="Autumn Combo">
+      <div class="info">
+        <span class="tag">LIMITED TIME OFFER</span>
+        <h3>Autumn Morning Combo</h3>
+        <p>Hot Latte + Fresh Butter Croissant</p>
+        <p><span class="price">RM 16.90</span><span class="old">RM 21.00</span></p>
+        <p><small>Valid Tue – Fri, 10:00 AM – 1:00 PM</small></p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500" alt="Student Deal">
+      <div class="info">
+        <span class="tag">STUDENT DEAL</span>
+        <h3>UiTM Student Discount 15%</h3>
+        <p>15% off all iced drinks (Present UiTM Student ID)</p>
+        <p class="price">15% OFF</p>
+        <p><small>Valid Tue – Thu, all day • Dine-in only</small></p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=500" alt="Weekend Duo">
+      <div class="info">
+        <span class="tag">VALUE SET</span>
+        <h3>Weekend Bloom Duo</h3>
+        <p>2 Selected Coffees + 2 Slices of Cake + Mini Dried Flower Bouquet</p>
+        <p><span class="price">RM 49.00</span><span class="old">RM 62.00</span></p>
+        <p><small>Valid Sat & Sun, while stocks last</small></p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=500" alt="Celebration Package">
+      <div class="info">
+        <span class="tag">EVENT PACKAGE</span>
+        <h3>Birthday & Anniversary Celebration Package</h3>
+        <p>Complimentary Mini Table Setup & Dried Flower Bouquet</p>
+        <p class="price">From RM 150 / Table</p>
+      </div>
+    </div>
+
+    <!-- Kotak Kod Promo -->
+    <div class="coupon">
+      <b>Promo Code: COZYAUTUMN5</b>
+      <button class="btn" onclick="copyPromo()">Copy Code</button>
+      <p><small>Enjoy RM 5 off on your first visit!</small></p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    Academic Disclaimer: This website is created solely for IMD318 UiTM group project purposes.<br>
+    &copy; <span id="year">2026</span> Cozy Cafe.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    function copyPromo() {
+      navigator.clipboard.writeText("COZYAUTUMN5");
+      alert("Promo code COZYAUTUMN5 copied!");
+    }
+  </script>
+
+</body>
+</html>
