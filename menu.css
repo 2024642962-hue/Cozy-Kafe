@@ -1,4 +1,4 @@
-/* menu.css - gaya page Menu Cozy Cafe */
+/* menu.css - gaya page untuk menu.html Cozy Cafe */
 
 *, *::before, *::after {
   box-sizing: border-box;
@@ -28,7 +28,7 @@ img {
   margin: 0 auto;
 }
 
-/* Navigasi atas */
+/* Navigation atas */
 .navbar {
   background-color: #FFFFFF;
   border-bottom: 1px solid #E2D3C1;
@@ -81,7 +81,7 @@ img {
   border-radius: 25px;
 }
 
-/* Tajuk & Penapis */
+/* Tajuk & Filter */
 .page-title-section {
   padding: 50px 0 20px;
   text-align: center;
