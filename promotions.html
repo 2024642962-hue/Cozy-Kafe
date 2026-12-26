@@ -5,16 +5,109 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cozy Cafe | Promotions</title>
 <style>
-  body { font-family: Arial, sans-serif; margin: 0; background: #FAF7F2; color: #3B281E; }
-  a { text-decoration: none; color: inherit; }
 
-  /* Navbar */
-  .nav { background: #fff; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #E2D3C1; flex-wrap: wrap; gap: 10px; }
-  .logo { font-family: Georgia, serif; font-size: 20px; font-weight: bold; color: #5C3D2E; display: flex; align-items: center; gap: 8px; }
-  .logo img { width: 35px; height: 35px; border-radius: 50%; object-fit: cover; }
-  .links { display: flex; gap: 15px; align-items: center; font-size: 14px; flex-wrap: wrap; }
-  .links a.active { color: #A06A42; font-weight: bold; border-bottom: 2px solid #A06A42; }
-  .btn { background: #A06A42; color: #fff; padding: 7px 14px; border-radius: 20px; font-weight: bold; border: none; cursor: pointer; }
+* {
+	margin: 0;
+	padding: 0;
+ 	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+	scroll-padding-top: 90px;
+}
+
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	background-color: #FAF7F2;
+	color: #3B281E;
+	line-height: 1.6;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+}
+
+img {
+	max-width: 100%;
+	display: block;
+}
+
+.container {
+	width: 90%;
+	max-width: 1100px;
+	margin: 0 auto;
+}
+
+/* ni navigation bar-ikut jah aisya punya 
+yg postion sticky tu dia mcm ensure bila kita tgh scroll kita punya navgiation bar tu sentiasa ada..
+kalau nk letak ..letak bwh padding dkt sini
+position: sticky;
+top: 0;
+z-index: 1000;
+*/
+.navbar {
+	background-color: #FFFFFF;
+	border-bottom: 1px solid #E2D3C1;
+	padding: 15px 0;
+}
+
+.nav-flex {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.logo-box {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	font-family: Georgia, serif;
+	font-size: 22px;
+	font-weight: bold;
+	color: #5C3D2E;
+}
+
+.logo-img {
+	width: 42px;
+	height: 42px;
+	border-radius: 50%;
+	object-fit: cover;
+}
+
+.nav-menu {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+}
+
+/* ni kalau nk letak hover tu mcm lalu atas word */
+/* ni mksud dia bila kita bukak page tu, navigation menu tu akan jadi active=jadi warna bold */
+.nav-menu a:hover, 
+.nav-menu a.active { 
+	color: #A06A42;
+	font-weight: bold;
+}
+
+/* ni kita nk letak mcm button dekat mn yg kita panggil function ni */
+/* !important tu utk dia pastikan highlight warna putih utk words....tkde un tkpo */
+.btn-book { 
+	background-color: #A06A42;
+	color: #FFFFFF !important; 
+	padding: 8px 18px;
+	border-radius: 25px;
+}
+
+/* ni utk bila ii nk design kotak/box */
+.btn-primary {
+	display: inline-block;
+	background-color: #A06A42;
+	color: #FFFFFF;
+	padding: 12px 24px;
+	border-radius: 25px;
+	font-weight: bold;
+}
 
   /* Banner */
   .banner { background: #5C3D2E; color: #fff; text-align: center; padding: 35px 15px; }
@@ -46,17 +139,22 @@
 </head>
 <body>
 
-  <!-- Menu Atas -->
-  <header class="nav">
-    <a href="index.html" class="logo">
-      <img src="logo.jpeg" alt="Logo" onerror="this.style.display='none'"> Cozy Cafe
-    </a>
-    <nav class="links">
+<header class="navbar">
+	<div class="container nav-flex">
+
+		<a href="index.html" class="logo-box">
+		<img src="logo.jpeg"
+		class="logo-img">
+
+
+			<span>Cozy Cafe</span>
+	</a>
+    <nav class="nav-menu">
       <a href="index.html">Home</a>
       <a href="about.html">About Us</a>
       <a href="menu.html">Menu</a>
       <a href="promotions.html" class="active">Promotions</a>
-      <a href="booking.html" class="btn">Book Celebration</a>
+      <a href="booking.html" class="btn-book">Book Celebration</a>
     </nav>
   </header>
 
