@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cozy Cafe | Book Celebration</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 20px; }
+body { font-family: Arial, Helvetica, sans-serif; background: #FAF7F2; color: #3B281E; line-height: 1.6; }
+a { text-decoration: none; color: inherit; }
+.container { width: 90%; max-width: 1100px; margin: 0 auto; }
+
+/* navigation bar (sama macam about.html) */
+.navbar { background: #FFFFFF; border-bottom: 1px solid #E2D3C1; padding: 15px 0; }
+.nav-flex { display: flex; justify-content: space-between; align-items: center; }
+.logo-box { display: flex; align-items: center; gap: 10px; font-family: Georgia, serif; font-size: 22px; font-weight: bold; color: #5C3D2E; }
+.logo-img { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; }
+.nav-menu { display: flex; align-items: center; gap: 20px; }
+.nav-menu a:hover, .nav-menu a.active { color: #A06A42; font-weight: bold; }
+.btn-book { background: #A06A42; color: #FFFFFF !important; padding: 8px 18px; border-radius: 25px; }
+.btn-primary { display: inline-block; text-align: center; background: #A06A42; color: #FFFFFF; padding: 12px 24px; border: 0; border-radius: 25px; font-weight: bold; font-size: 15px; cursor: pointer; }
+
+.hero { padding: 20px; background: #A06A42; color: #FFFFFF; font-family: Georgia, serif; text-align: center; }
+
+/* package */
+section.block { padding: 55px 0; }
+h2 { font-family: Georgia, serif; font-size: 34px; color: #5C3D2E; text-align: center; margin-bottom: 8px; }
+.sub { text-align: center; color: #6E584B; margin-bottom: 30px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+.card { min-height: 380px; border-radius: 15px; padding: 25px; display: flex; flex-direction: column; gap: 12px; color: #FFFFFF; background-size: cover; background-position: center; }
+.card h3 { font-family: Georgia, serif; font-size: 24px; }
+.card ul { padding-left: 18px; flex: 1; }
+.price { color: #EADCC9; font-size: 22px; font-weight: bold; }
+
+/* ===== GAMBAR BACKGROUND PACKAGE ===== */
+.petite {
+  background-image: linear-gradient(rgba(37,22,14,0.55), rgba(37,22,14,0.85)),
+  url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600');
+}
+.bloom {
+  background-image: linear-gradient(rgba(37,22,14,0.55), rgba(37,22,14,0.85)),
+  url('https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=600');
+}
+.grand {
+  background-image: linear-gradient(rgba(37,22,14,0.55), rgba(37,22,14,0.85)),
+  url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600');
+}
+
+/* borang booking */
+.form-section { background: #EADCC9; }
+form, .result { max-width: 700px; margin: 0 auto; background: #FFFFFF; border-radius: 15px; padding: 30px; }
+.fields { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 22px; }
+label { display: block; font-weight: bold; color: #5C3D2E; font-size: 14px; }
+input, select, textarea { width: 100%; margin-top: 5px; padding: 10px; border: 1px solid #DDD5C5; border-radius: 8px; font: inherit; font-weight: normal; background: #FAF7F2; color: #3B281E; }
+.full { grid-column: 1 / -1; }
+.result { margin-top: 20px; border: 2px solid #425B45; }
+.result[hidden] { display: none; }
+
+.footer { background: #25160E; color: #EADCC9; text-align: center; padding: 25px 0; font-size: 14px; }
+
+@media (max-width: 768px) {
+  .nav-flex { flex-direction: column; gap: 12px; text-align: center; }
+  .nav-menu { flex-wrap: wrap; justify-content: center; }
+  .grid, .fields { grid-template-columns: 1fr; }
+  h2 { font-size: 28px; }
+}
+</style>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container nav-flex">
+    <a href="index.html" class="logo-box">
+      <img src="logo.jpeg" alt="Logo Cozy Cafe" class="logo-img">
+      <span>Cozy Cafe</span>
+    </a>
+    <nav class="nav-menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="menu.html">Menu</a>
+      <a href="promotions.html">Promotions</a>
+      <a href="booking.html" class="btn-book">Book Celebration</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero"><h1>Book Your Celebration</h1></section>
+
+<!-- bahagian package -->
+<section class="block" id="packages">
+  <div class="container">
+    <h2>Celebration Packages</h2>
+    <p class="sub">Birthday and anniversary table setups with an autumn touch.</p>
+    <div class="grid">
+      <div class="card petite">
+        <h3>Autumn Petite</h3>
+        <span class="price">From RM 150 / Table</span>
+        <ul><li>Mini table setup</li><li>Dried flower bouquet</li></ul>
+        <a href="#booking-form" class="btn-primary" onclick="pick('Autumn Petite')">Choose</a>
+      </div>
+      <div class="card bloom">
+        <h3>Autumn Bloom</h3>
+        <span class="price">From RM 220 / Table</span>
+        <ul><li>Autumn flower table decoration</li><li>Mini bouquet</li><li>Special cake</li></ul>
+        <a href="#booking-form" class="btn-primary" onclick="pick('Autumn Bloom')">Choose</a>
+      </div>
+      <div class="card grand">
+        <h3>Autumn Grand</h3>
+        <span class="price">From RM 300 / Table</span>
+        <ul><li>Full table decoration</li><li>Flower bouquet</li><li>Special cake</li><li>Drinks for 4 guests</li></ul>
+        <a href="#booking-form" class="btn-primary" onclick="pick('Autumn Grand')">Choose</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- borang booking -->
+<section class="block form-section" id="booking-form">
+  <div class="container">
+    <h2>Booking Form</h2>
+    <p class="sub">Tuesday to Sunday, 10 am to 10 pm. Closed on Monday.</p>
+
+    <form id="form">
+      <div class="fields">
+        <label>Name<input type="text" id="name" required></label>
+        <label>Phone number<input type="tel" id="phone" pattern="[0-9+\- ]{9,15}" title="9 to 15 digits" required></label>
+        <label>Date<input type="date" id="date" required></label>
+        <label>Time<input type="time" id="time" min="10:00" max="20:00" required></label>
+        <label>Number of guests<input type="number" id="guests" min="1" max="20" required></label>
+        <label>Occasion
+          <select id="occasion"><option>Birthday</option><option>Anniversary</option><option>Other</option></select>
+        </label>
+        <label class="full">Package
+          <select id="package"><option>Autumn Petite</option><option>Autumn Bloom</option><option>Autumn Grand</option></select>
+        </label>
+        <label class="full">Special request<textarea id="note" rows="3"></textarea></label>
+      </div>
+      <button type="submit" class="btn-primary">Confirm Booking</button>
+    </form>
+
+    <div class="result" id="result" hidden></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p><strong>Disclaimer:</strong> This website is used for assignment IMD318 purpose only.</p>
+    <p>&copy; 2026 Cozy Cafe Sungai Petani. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+const get = id => document.getElementById(id);
+
+// pilih package bila tekan button "Choose"
+function pick(name) { get('package').value = name; }
+
+// tak boleh pilih tarikh lepas
+const now = new Date();
+now.setMinutes(now.getMinutes() - now.getTimezoneOffset());
+get('date').min = now.toISOString().slice(0, 10);
+
+// kedai tutup hari Isnin
+get('date').addEventListener('input', e => {
+  const monday = new Date(e.target.value).getUTCDay() === 1;
+  e.target.setCustomValidity(monday ? 'Sorry, we are closed on Monday.' : '');
+});
+
+get('form').addEventListener('submit', e => {
+  e.preventDefault();
+  const box = get('result');
+  box.textContent = 'Thank you, ' + get('name').value + '! Your ' + get('package').value +
+    ' booking for ' + get('guests').value + ' guest(s) on ' + get('date').value +
+    ' at ' + get('time').value + ' has been recorded. (Demo only: nothing is sent to the cafe.)';
+  box.hidden = false;
+  e.target.reset();
+});
+</script>
+</body>
+</html>
