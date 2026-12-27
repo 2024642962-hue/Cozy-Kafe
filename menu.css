@@ -214,6 +214,7 @@ img {
 
 .footer p {
   margin: 0;
+	padding: 0px;
 }
 
 a:focus-visible,
