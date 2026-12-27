@@ -83,6 +83,8 @@ img {
   padding: 50px 0 20px;
   text-align: center;
 }
+
+  /* ni untuk hero punya */
 .hero {
   background-color: #5C3D2E;
   padding: 23px;
@@ -104,6 +106,7 @@ img {
   margin: 0;
   line-height: 1.4;
 }
+
 .filter-bar {
   display: flex;
   flex-wrap: wrap;
@@ -138,8 +141,6 @@ img {
   font-family: Georgia, serif;
   font-size: 26px;
   color: #5C3D2E;
-  padding-bottom: 8px;
-  margin-bottom: 20px;
   border-bottom: 2px solid #E2D3C1;
 }
 
@@ -223,7 +224,7 @@ img {
 
 .footer p {
   margin: 0;
-	padding: 0px;
+  padding: 0px;
 }
 
 a:focus-visible,
