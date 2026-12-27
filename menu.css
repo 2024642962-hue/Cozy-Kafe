@@ -212,6 +212,10 @@ img {
   font-size: 14px;
 }
 
+.footer p {
+  margin: 0;
+}
+
 a:focus-visible,
 .filter-btn:focus-visible {
   outline: 3px solid #A06A42;
